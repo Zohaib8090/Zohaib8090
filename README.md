@@ -47,4 +47,3 @@ I architect custom Linux operating systems, native mobile IDEs, and Model Contex
 | [**Tasky-reminders**](https://github.com/Zohaib8090/Tasky-reminders) | Native task and reminder management application. | Kotlin |
 | [**namaz-times**](https://github.com/Zohaib8090/namaz-times) | Lightweight prayer times utility for Android. | Kotlin |
 | [**redesigned-vlc**](https://github.com/Zohaib8090/redesigned-vlc) | Modernized UI redesign fork of the VLC media player. | C |
-|
