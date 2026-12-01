@@ -18,11 +18,12 @@ I architect custom Linux operating systems, native mobile IDEs, and Model Contex
 | [**zohara**](https://github.com/Zohaib8090/zohara) | General-purpose OS based on Arch Linux with the Zen kernel and custom optimizations. | Rust |
 | [**zohara-agent**](https://github.com/Zohaib8090/zohara-agent) | Native AI integration and system agent for Zohara OS. | Rust |
 | [**zohara-settings**](https://github.com/Zohaib8090/zohara-settings) | System settings and configuration manager for Zohara OS. | Rust |
-| [**zohara-updates-system**](https://github.com/Zohaib8090/zohara-updates-system) | Over-the-air (OTA) update engine for Zohara OS. | Rust |
-| [**zohara-apps**](https://github.com/Zohaib8090/zohara-apps) | Core bundled applications for Zohara OS. | Rust |
-| [**zohara-link**](https://github.com/Zohaib8090/zohara-link) | Cross-platform companion app connecting Android phones with Zohara OS. | Kotlin |
-| [**zohara-packages**](https://github.com/Zohaib8090/zohara-packages) | Custom package repository and PKGBUILDs for Zohara OS. | Shell |
-| [**zohara-pipeline**](https://github.com/Zohaib8090/zohara-pipeline) | Signed manifest tooling and build approval CI pipeline. | Shell |
+| [**zohara-terminal**](https://github.com/Zohaib8090/zohara-terminal) | Terminal with safety checks for destructive commands. | Rust |
+| [**zohara-updates-system**](https://github.com/Zohaib8090/zohara-updates-system) | Web dashboard for publishing Zohara package updates. | Rust |
+| [**zohara-apps**](https://github.com/Zohaib8090/zohara-apps) | Replacements for Zohara's user tools (in progress). | Rust |
+| [**zohara-link**](https://github.com/Zohaib8090/zohara-link) | Companion app connecting Android phones with Zohara OS (early prototype). | Kotlin |
+| [**zohara-packages**](https://github.com/Zohaib8090/zohara-packages) | Custom package repository and update channels for Zohara OS. | Shell |
+| [**zohara-pipeline**](https://github.com/Zohaib8090/zohara-pipeline) | Signed update-approval manifest and tools. | Shell |
 | [**zohara-website**](https://github.com/Zohaib8090/zohara-website) | Official web portal for Zohara OS. | HTML |
 
 ---
@@ -32,8 +33,8 @@ I architect custom Linux operating systems, native mobile IDEs, and Model Contex
 | Repository | Description | Tech Stack |
 | :--- | :--- | :--- |
 | [**KodrixIDE**](https://github.com/Zohaib8090/KodrixIDE) | Native, high-performance Android IDE built as a true mobile alternative to VS Code. | Kotlin / C |
-| [**kodrix-ai-agent**](https://github.com/Zohaib8090/kodrix-ai-agent) | Autonomous AI coding platform and assistant for KodrixIDE. | Kotlin |
-| [**KodrixMarketplace**](https://github.com/Zohaib8090/KodrixMarketplace) | Plugin and extension ecosystem backend for KodrixIDE. | Python |
+| [**kodrix-ai-agent**](https://github.com/Zohaib8090/kodrix-ai-agent) | AI coding agent for Android that builds apps from plain-language descriptions. | Kotlin |
+| [**KodrixMarketplace**](https://github.com/Zohaib8090/KodrixMarketplace) | Extension and runtime registry for KodrixIDE. | Python |
 | [**GitHub-MCP**](https://github.com/Zohaib8090/GitHub-MCP) | Self-hosted GitHub MCP connector for Claude with OAuth and stateless encrypted tokens. | JavaScript |
 | [**Spotify-mcp**](https://github.com/Zohaib8090/Spotify-mcp) | Model Context Protocol server for controlling and querying Spotify via AI agents. | Python |
 
@@ -46,4 +47,11 @@ I architect custom Linux operating systems, native mobile IDEs, and Model Contex
 | [**lock-clock**](https://github.com/Zohaib8090/lock-clock) | Always-On-Display clock for non-AOD Android devices with 88 styles, widgets, and music controls. | Java |
 | [**Tasky-reminders**](https://github.com/Zohaib8090/Tasky-reminders) | Native task and reminder management application. | Kotlin |
 | [**namaz-times**](https://github.com/Zohaib8090/namaz-times) | Lightweight prayer times utility for Android. | Kotlin |
-| [**redesigned-vlc**](https://github.com/Zohaib8090/redesigned-vlc) | Modernized UI redesign fork of the VLC media player. | C |
+
+---
+
+### 🍴 Forks
+
+| Repository | Based on |
+| :--- | :--- |
+| [**redesigned-vlc**](https://github.com/Zohaib8090/redesigned-vlc) | Fork of [StickyGonzales/vlc-redesign-juxtopposed](https://github.com/StickyGonzales/vlc-redesign-juxtopposed), a VLC redesign. |
