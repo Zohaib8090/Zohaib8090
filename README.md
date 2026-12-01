@@ -2,7 +2,6 @@
 
 **Systems Engineer, OS Developer & AI Tooling Builder**
 
-[![Website](https://img.shields.io/badge/zohaib.dev-1a1b26?style=for-the-badge&logo=google-chrome&logoColor=7aa2f7)](https://zohaib.dev)
 [![Email](https://img.shields.io/badge/Gmail-1a1b26?style=for-the-badge&logo=gmail&logoColor=f7768e)](mailto:zohaibbaig144@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-1a1b26?style=for-the-badge&logo=linkedin&logoColor=7dcfff)](https://www.linkedin.com/in/zohaib-baig-38618a2b5)
 [![Instagram](https://img.shields.io/badge/@zo._.baig-1a1b26?style=for-the-badge&logo=instagram&logoColor=bb9af7)](https://www.instagram.com/zo._.baig/)
