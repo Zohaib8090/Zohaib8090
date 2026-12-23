@@ -15,13 +15,14 @@ I build custom Linux operating systems, native mobile IDEs, and Model Context Pr
 
 | Repository | Description | Tech Stack |
 | :--- | :--- | :--- |
-| [**zohara**](https://github.com/Zohaib8090/zohara) | The distribution itself: Arch Linux base, KDE Plasma 6, Windows 11-style desktop, Zen kernel. | Shell / archiso |
-| [**zohara-agent**](https://github.com/Zohaib8090/zohara-agent) | Native AI integration and system agent for Zohara OS. | Rust |
+| [**zohara**](https://github.com/Zohaib8090/zohara) | The distribution itself: Arch Linux base, KDE Plasma 6, Windows 11-style desktop, Zen kernel. Also holds the Zohara Store. | Shell / Rust / archiso |
+| [**zohara-desktop**](https://github.com/Zohaib8090/zohara-desktop) | Zohara's own Wayland compositor, shell and lock screen (experimental, tested in virtual machines only). | Rust |
+| [**zohara-agent**](https://github.com/Zohaib8090/zohara-agent) | AI assistant that can work on your computer under your permission settings, with desktop, web, Android and terminal versions. | Rust / Kotlin |
 | [**zohara-settings**](https://github.com/Zohaib8090/zohara-settings) | System Settings app for Zohara OS. | Rust / GTK4 |
 | [**zohara-terminal**](https://github.com/Zohaib8090/zohara-terminal) | Terminal with built-in safety checks for destructive commands. | Rust |
-| [**zohara-updates-system**](https://github.com/Zohaib8090/zohara-updates-system) | Web dashboard for publishing Zohara package updates. | Rust |
+| [**zohara-updates-system**](https://github.com/Zohaib8090/zohara-updates-system) | Web dashboard for publishing Zohara package updates and ISOs. | Rust |
 | [**zohara-apps**](https://github.com/Zohaib8090/zohara-apps) | Native replacements for Zohara's user-facing tools (work in progress). | Rust |
-| [**zohara-link**](https://github.com/Zohaib8090/zohara-link) | Companion app that connects Android phones to Zohara OS and shares files between them (early prototype). | Kotlin |
+| [**zohara-link**](https://github.com/Zohaib8090/zohara-link) | Companion app that connects Android phones to Zohara OS to share clipboard, files and notifications (early prototype). | Kotlin / Rust |
 | [**zohara-packages**](https://github.com/Zohaib8090/zohara-packages) | Custom package repository with stable, beta and alpha update channels. | Shell |
 | [**zohara-pipeline**](https://github.com/Zohaib8090/zohara-pipeline) | Signed update-approval manifest and release tooling. | Shell |
 | [**zohara-website**](https://github.com/Zohaib8090/zohara-website) | Official website and ISO download portal for Zohara OS. | HTML |
@@ -34,9 +35,11 @@ I build custom Linux operating systems, native mobile IDEs, and Model Context Pr
 | :--- | :--- | :--- |
 | [**KodrixIDE**](https://github.com/Zohaib8090/KodrixIDE) | Native, high-performance Android IDE built as a true mobile alternative to VS Code. | Kotlin / C |
 | [**kodrix-ai-agent**](https://github.com/Zohaib8090/kodrix-ai-agent) | AI coding agent for Android that builds apps from plain-language descriptions. | Kotlin |
-| [**KodrixMarketplace**](https://github.com/Zohaib8090/KodrixMarketplace) | Extension and runtime registry for KodrixIDE. | Python |
-| [**GitHub-MCP**](https://github.com/Zohaib8090/GitHub-MCP) | Self-hosted GitHub MCP connector for Claude with OAuth and stateless encrypted tokens. | JavaScript |
+| [**KodrixMarketplace**](https://github.com/Zohaib8090/KodrixMarketplace) | Extension and runtime registry for KodrixIDE. | JSON |
+| [**GitHub-MCP**](https://github.com/Zohaib8090/GitHub-MCP) | Self-hosted GitHub MCP connector for Claude and Gemini with OAuth and stateless encrypted tokens. | JavaScript |
 | [**Spotify-mcp**](https://github.com/Zohaib8090/Spotify-mcp) | MCP server for controlling and querying Spotify through AI agents. | Python |
+| [**claude-desktop-arch**](https://github.com/Zohaib8090/claude-desktop-arch) | **Unofficial** Arch Linux package for Claude Desktop, built from Anthropic's own `.deb`, with a one-command install. Not affiliated with Anthropic. | Shell |
+| [**agya**](https://github.com/Zohaib8090/agya) | Terminal tool for using several of your own Google accounts with the Antigravity CLI on Linux. Not affiliated with Google. | Rust |
 
 ---
 
@@ -45,8 +48,11 @@ I build custom Linux operating systems, native mobile IDEs, and Model Context Pr
 | Repository | Description | Tech Stack |
 | :--- | :--- | :--- |
 | [**lock-clock**](https://github.com/Zohaib8090/lock-clock) | Always-On Display clock for Android phones without AOD: 88 styles, widgets and music controls. | Java |
-| [**Tasky-reminders**](https://github.com/Zohaib8090/Tasky-reminders) | Native task and reminder manager. | Kotlin |
+| [**Tasky-reminders**](https://github.com/Zohaib8090/Tasky-reminders) | TaskNest: tasks, reminders and notes that stay on your phone, with no account or server. | Kotlin |
 | [**namaz-times**](https://github.com/Zohaib8090/namaz-times) | Lightweight prayer times app for Android. | Kotlin |
+| [**Screen-blur**](https://github.com/Zohaib8090/Screen-blur) | Software privacy screen for Android that blurs messages in the apps you choose; tap to peek. | Kotlin |
+| [**Network-Firewall**](https://github.com/Zohaib8090/Network-Firewall) | Per-app Wi-Fi and mobile data firewall for Android, no root needed. | Kotlin |
+| [**rusty-mc-laucher**](https://github.com/Zohaib8090/rusty-mc-laucher) | Rusty-Launcher: Minecraft launcher and game engine in Rust (early development, the game does not start yet). | Rust / Slint |
 
 ---
 
@@ -54,4 +60,5 @@ I build custom Linux operating systems, native mobile IDEs, and Model Context Pr
 
 | Repository | Based on |
 | :--- | :--- |
+| [**filmfinder.io**](https://github.com/Zohaib8090/filmfinder.io) | [areebahmed17082008-dot/filmfinder.io](https://github.com/areebahmed17082008-dot/filmfinder.io), a friend's movie and TV recommendation site that I add features to. |
 | [**redesigned-vlc**](https://github.com/Zohaib8090/redesigned-vlc) | [StickyGonzales/vlc-redesign-juxtopposed](https://github.com/StickyGonzales/vlc-redesign-juxtopposed), a VLC redesign. |
