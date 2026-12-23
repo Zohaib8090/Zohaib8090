@@ -55,3 +55,7 @@ I build custom Linux operating systems, native mobile IDEs, and Model Context Pr
 | Repository | Based on |
 | :--- | :--- |
 | [**redesigned-vlc**](https://github.com/Zohaib8090/redesigned-vlc) | [StickyGonzales/vlc-redesign-juxtopposed](https://github.com/StickyGonzales/vlc-redesign-juxtopposed), a VLC redesign. |
+
+---
+
+<sub>Most of my projects use my own [MIT No-AI License](LICENSE): the MIT terms, but no AI training on the code and no feeding it to AI tools. Each repository says which license applies.</sub>
