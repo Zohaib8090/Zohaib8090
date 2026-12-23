@@ -60,5 +60,6 @@ I build custom Linux operating systems, native mobile IDEs, and Model Context Pr
 
 | Repository | Based on |
 | :--- | :--- |
+| [**moonlight-android-adv**](https://github.com/Zohaib8090/moonlight-android-adv) | [moonlight-stream/moonlight-android](https://github.com/moonlight-stream/moonlight-android), with an editor for on-screen keyboard controls that I'm adding (work in progress). |
 | [**filmfinder.io**](https://github.com/Zohaib8090/filmfinder.io) | [areebahmed17082008-dot/filmfinder.io](https://github.com/areebahmed17082008-dot/filmfinder.io), a friend's movie and TV recommendation site that I add features to. |
 | [**redesigned-vlc**](https://github.com/Zohaib8090/redesigned-vlc) | [StickyGonzales/vlc-redesign-juxtopposed](https://github.com/StickyGonzales/vlc-redesign-juxtopposed), a VLC redesign. |
