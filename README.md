@@ -17,7 +17,7 @@ I build custom Linux operating systems, native mobile IDEs, and Model Context Pr
 | :--- | :--- | :--- |
 | [**zohara**](https://github.com/Zohaib8090/zohara) | The distribution itself: Arch Linux base, KDE Plasma 6, Windows 11-style desktop, Zen kernel. Also holds the Zohara Store. | Shell / Rust / archiso |
 | [**zohara-desktop**](https://github.com/Zohaib8090/zohara-desktop) | Zohara's own Wayland compositor, shell and lock screen (experimental, tested in virtual machines only). | Rust |
-| [**zohara-agent**](https://github.com/Zohaib8090/zohara-agent) | AI assistant that can work on your computer under your permission settings, with desktop, [web](https://zohara-agent.zohaibbaig.com/), Android and terminal versions. | Rust / Kotlin |
+| [**zohara-agent**](https://github.com/Zohaib8090/zohara-agent) | AI assistant that can work on your computer under your permission settings, with desktop, [web](https://zohara-agent.duckdns.org/), Android and terminal versions. | Rust / Kotlin |
 | [**zohara-settings**](https://github.com/Zohaib8090/zohara-settings) | System Settings app for Zohara OS. | Rust / GTK4 |
 | [**zohara-terminal**](https://github.com/Zohaib8090/zohara-terminal) | Terminal with built-in safety checks for destructive commands. | Rust |
 | [**zohara-updates-system**](https://github.com/Zohaib8090/zohara-updates-system) | Web dashboard for publishing Zohara package updates and ISOs. | Rust |
@@ -66,7 +66,7 @@ I build custom Linux operating systems, native mobile IDEs, and Model Context Pr
 | [retroemu.zohaibbaig.com](https://retroemu.zohaibbaig.com/) | NES emulator that runs in the browser. |
 | [unitconverter.zohaibbaig.com](https://unitconverter.zohaibbaig.com/) | Unit converter with 15 categories. |
 | [releasestracker.zohaibbaig.com](https://releasestracker.zohaibbaig.com/) | GitHub release and download tracker. |
-| [keeponline.zohaibbaig.com](https://keeponline.zohaibbaig.com/) | Keeps free Render services awake. |
+| [keeponline.duckdns.org](https://keeponline.duckdns.org/) | Keeps free Render services awake. |
 
 ---
 
